@@ -9,8 +9,8 @@ _Issues_ are tasks, primarily relating to software or hardware. These tasks broa
 ## Projects
 _Projects_ organize high-level thoughts, ideas, and initiatives in kanban-style columns. The following format should be used for descriptive items:
 
-    **Nat Geo, Early Career**
-    Due October 9, 2019 | [Solicitation](link)
+    **Organization, Title**
+    Due Date | [Solicitation](link)
     ___
     Description
 
