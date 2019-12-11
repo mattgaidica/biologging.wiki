@@ -4,6 +4,7 @@ These calculators were built using [CALCONIC_](https://app.calconic.com) and are
 * [Battery Life Estimate](https://www.calconic.com/calculator-widgets/battery-life-estimate/5dd9ea448684ea001eb016b7)
 * [Determine Battery Capacity and Weight from Volume](https://www.calconic.com/calculator-widgets/determine-from-volume/5dd9d0ed8684ea001eb016a3)
 * [Long-term Memory Storage Calculator](https://www.calconic.com/calculator-widgets/memory-calculator/5ddc64928684ea001eb0189c)
+* [Solar Charging LiPo Battery](https://www.calconic.com/calculator-widgets/solar-charging-lipo/5df0022064f5a700295764ad)
 
 ### Low-power Modes
 There are several key strategies (software and hardware) to maintain low-power. Some code examples are located in the [ARBO Arduino repository](https://github.com/mattgaidica/ARBO_Arduino).
