@@ -59,5 +59,5 @@ _Key Questions. What exists—who has measured these variables in wild animals? 
  1. Basner, M., Savitt, A., Moore, T. M., Port, A. M., McGuire, S., Ecker, A. J., . . . Gur, R. C. (2015). Development and Validation of the Cognition Test Battery for Spaceflight. Aerosp Med Hum Perform, 86(11), 942-952. doi:10.3357/AMHP.4343.2015
  2. Anderson, R. A., McBrayer, L. D., & Herrel, A. (2008). Bite force in vertebrates: opportunities and caveats for use of a nonpareil whole-animal performance measure. Biological Journal of the Linnean Society, 93(4), 709-720.
 
-| Printed from `https://github.com/mattgaidica/biologging/wiki/Open-Questions` | <img src="https://github.com/mattgaidica/biologging/blob/master/assets/images/qr_open-questions.png?raw=true" width="35%" /> |
+| Printed from `https://github.com/mattgaidica/biologging/wiki/Open-Questions` | <img src="https://github.com/mattgaidica/biologging/blob/master/assets/images/qr_open-questions.png?raw=true" width="65%" /> |
 | --- | --- |
