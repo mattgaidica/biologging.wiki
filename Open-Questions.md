@@ -27,6 +27,8 @@ The temporal resolution of glucocorticoid measurements suffer because of the sam
 
 _Key Questions. Has anyone done this? What types of catch trays or motorized devices exist that can withstand the elements (i.e. IP6)? How do we ensure feces make it through the cage and we are not collecting old samples?_
 
+ 1. Littermaid: https://www.youtube.com/watch?v=0o1LkLkFMrQ
+
 ## SOFTWARE
 ### Power Planning and Optimal Recording Techniques
 Bio-loggers implemented on small animals cannot record high-resolution data (>200 Hz) for very long due to body mass limitations on battery size. Therefore, in order to perform long-duration studies, sub-sampling data is necessary, where the devices transition from a low-power, to high-power mode. The cost of losing important information about the animal’s behavior or physiology is therefore at risk, however, the relative trade-off is not well characterized.
