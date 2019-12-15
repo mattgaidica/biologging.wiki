@@ -21,7 +21,12 @@ Analog VHF collars are used to track and locate animals via transmitting collars
 _Key Questions. Is there high enough fidelity on the VHF signal to triangulate data? What would the necessary grid size be? What is the temporal resolution? Is this idea reasonable to implement at scale across an entire field site?_
 
  1. Bartolommei, P., Francucci, S., & Pezzo, F. (2013). Accuracy of conventional radio telemetry estimates: a practical procedure of measurement. Hystrix, the Italian Journal of Mammalogy, 23(2), 12-18.
- 
+
+### Glucocorticoid Catch Tray
+The temporal resolution of glucocorticoid measurements suffer because of the sampling methods (e.g., blood, hair, feces). However, in caged animals, we have the opportunity to unobtrusively collect feces through a catch tray, yet it would take a monumental effort on behalf of a researcher to obtain and organize those samples every ~2 hours. Therefore, a collection mechanism is needed that is robust and could be approved on an institutional protocol.
+
+_Key Questions. Has anyone done this? What types of catch trays or motorized devices exist that can withstand the elements (i.e. IP6)? How do we ensure feces make it through the cage and we are not collecting old samples?_
+
 ## SOFTWARE
 ### Power Planning and Optimal Recording Techniques
 Bio-loggers implemented on small animals cannot record high-resolution data (>200 Hz) for very long due to body mass limitations on battery size. Therefore, in order to perform long-duration studies, sub-sampling data is necessary, where the devices transition from a low-power, to high-power mode. The cost of losing important information about the animal’s behavior or physiology is therefore at risk, however, the relative trade-off is not well characterized.
