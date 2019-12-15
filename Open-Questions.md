@@ -35,26 +35,26 @@ _Key Questions. Are there existing models or tools that have dealt with this pro
 
  1. Spivey, R. J., & Bishop, C. M. (2014). An implantable instrument for studying the long-term flight biology of migratory birds. Rev Sci Instrum, 85(1), 014301. doi:10.1063/1.4854635
 
-### Neural Entrainment
-Brains rhythms are correlated with, and potentially causal to, cognitive and behavioral states. Electrical or optogenetic stimulation has proved useful in determining how inducing or augmenting rhythms affects an organism. However, how rhythms can be entrained via external stimulation is less clear. Many modalities have been considered: auditory, visual, tactile, etc. In addition to efficacy and spatial distribution of these rhythms on the brain (i.e. does auditory entrainment only affect auditory circuits?), it is appreciated that out of phase stimulation can reduce oscillatory patterns rather than induce them, a phenomenon under current investigation in the fields of brain stimulation and biofeedback.
-
-_Key Questions. What are the current, validated methods of entrainment? How would could we achieve this in a bio-logger or animal? How would we validate it? How to do on-board, real-time oscillation phase detection (and do we need to)?_
-
- 1. Kim, J., Gulati, T., & Ganguly, K. (2019). Competing Roles of Slow Oscillations and Delta Waves in Memory Consolidation versus Forgetting. Cell, 179(2), 514-526. e13. Retrieved from https://www.sciencedirect.com/science/article/pii/S0092867419309596
- 2. Gaidica, M., Hurst, A., Cyr, C., & Leventhal, D. K. (2019). Interactions between motor thalamic field potentials and single unit spiking predict behavior in rats. doi:10.1101/642991
- 3. Cagnan, H., Pedrosa, D., Little, S., Pogosyan, A., Cheeran, B., Aziz, T., . . . Brown, P. (2017). Stimulating at the right time: phase-specific deep brain stimulation. Brain, 140(1), 132-145. doi:10.1093/brain/aww286
- 4. EEG Analysis on Brain.fm (Sleep): https://www.brain.fm/assets/pdfs/EEGSleepAnalysis.pdf 
-
 ## APPLICATIONS
 ### Circadian Entrainment
 There are cues all around us, namely, light/dark cycles that regulate our internal circadian rhythms. When these cues are obstructed, health is compromised. The Yukon is a good example where darkness is reduced during summer. The effects of such a drastic change on the ability to sleep deeply has many open questions. Any effort to correlate stress and sleep (as well as sleep states) must consider the circadian pressures that are present and whether access to deep sleep states is possible.
 
-_Key Questions. What do we get a “poor sleep” when we watch tv at night? Do those effects apply to terrestrial environments and seasonal shifts in light availability? Does circadian entrainment correlate with performance or fitness? Can we augment the environment to enhance deep sleep?_
+_Key Questions. Why do we get a “poor sleep” when we watch tv at night? Do those effects apply to terrestrial environments and seasonal shifts in light availability? Does circadian entrainment correlate with performance or fitness? How do we measure the circadian phase? Can we augment the environment to enhance deep sleep?_
 
  1. Eban-Rothschild, A., Giardino, W. J., & de Lecea, L. (2017). To sleep or not to sleep: neuronal and ecological insights. Current Opinion in Neurobiology, 44, 132-138. doi:10.1016/j.conb.2017.04.010
  2. Bellesi, M., Riedner, B. A., Garcia-Molina, G. N., Cirelli, C., & Tononi, G. (2014). Enhancement of sleep slow waves: underlying mechanisms and practical consequences. Front Syst Neurosci, 8, 208. doi:10.3389/fnsys.2014.00208
  3. Aulsebrook, A. E., Jones, T. M., Rattenborg, N. C., Roth, T. C., & Lesku, J. A. (2016). Sleep Ecophysiology: Integrating Neuroscience and Ecology. Trends Ecol Evol, 31(8), 590-599. doi:10.1016/j.tree.2016.05.004
  4. Goel, N., Basner, M., Rao, H., & Dinges, D. F. (2013). Circadian rhythms, sleep deprivation, and human performance. In Progress in molecular biology and translational science 119 (pp. 155-190). Elsevier.
+
+### Neural Entrainment
+Brains rhythms are correlated with, and potentially causal to, cognitive and behavioral states. Electrical or optogenetic stimulation has proved useful in determining how inducing or augmenting rhythms affects an organism. However, how rhythms can be entrained via external stimulation is less clear. Many modalities have been considered: auditory, visual, tactile, etc. In addition to efficacy and spatial distribution of these rhythms on the brain (i.e. does auditory entrainment only affect auditory circuits?), it is appreciated that out of phase stimulation can reduce oscillatory patterns rather than induce them, a phenomenon under current investigation in the fields of brain stimulation and biofeedback.
+
+_Key Questions. What are the current, validated methods of entrainment? How would we achieve this in a bio-logger or animal? How would we validate it? How to accomplish real-time oscillation phase detection (and do we need to)?_
+
+ 1. Kim, J., Gulati, T., & Ganguly, K. (2019). Competing Roles of Slow Oscillations and Delta Waves in Memory Consolidation versus Forgetting. Cell, 179(2), 514-526. e13. Retrieved from https://www.sciencedirect.com/science/article/pii/S0092867419309596
+ 2. Gaidica, M., Hurst, A., Cyr, C., & Leventhal, D. K. (2019). Interactions between motor thalamic field potentials and single unit spiking predict behavior in rats. doi:10.1101/642991
+ 3. Cagnan, H., Pedrosa, D., Little, S., Pogosyan, A., Cheeran, B., Aziz, T., . . . Brown, P. (2017). Stimulating at the right time: phase-specific deep brain stimulation. Brain, 140(1), 132-145. doi:10.1093/brain/aww286
+ 4. EEG Analysis on Brain.fm (Sleep): https://www.brain.fm/assets/pdfs/EEGSleepAnalysis.pdf 
 
 ### Physical and Cognitive Performance Tasks
 Wild animals offer a significant challenge in assessing day-to-day performance measures. However, in order to translate fieldwork to problems of human performance, we need experiments that do just that. Furthermore, training a wild animal is not only sufficiently difficult but may augment their environment in a way that affects the variables being studied (e.g., if a behavior is rewarded, they are increasing their calorie intake and likely to forage less). Developing a set of experiments that addresses both physical and cognitive performance would bolster studies attempting to address human work where deficits in these domains have already been demonstrated.
