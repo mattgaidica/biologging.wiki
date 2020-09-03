@@ -7,8 +7,8 @@ These calculators were built using [CALCONIC_](https://app.calconic.com) and are
 * [Solar Charging LiPo Battery](https://www.calconic.com/calculator-widgets/solar-charging-lipo/5df0022064f5a700295764ad)
 
 ### Low-power Modes
-There are several key strategies (software and hardware) to maintain low-power. Some code examples are located in the [ARBO Arduino repository](https://github.com/mattgaidica/ARBO_Arduino).
-* Use FRAM (~8MB of storage, >5 minutes of streaming data) as temporary data storage to mitigate power costs of the uSD card (1mV vs. 13mV)
+There are several key strategies (software and hardware) to maintain low-power.
+* Use FRAM (~8MB of storage, >5 minutes of streaming data) as temporary data storage to mitigate power costs of NAND or micro-SD card storage
 * Use accelerometer or real-time clock (RTC) interrupts to wake the device when needed
 * Shutdown serial ports when unused
 * Shutdown bipolar supplies when unused
