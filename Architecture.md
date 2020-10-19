@@ -1,5 +1,6 @@
 ## System Architecture
-*last updated: September 3, 2020*
+
+![](https://github.com/mattgaidica/biologging/blob/master/assets/images/ARBO_RB_billboard.png?raw=true)
 ![](https://github.com/mattgaidica/biologging/blob/master/assets/images/ESLO_TI_Power.png?raw=true)
 
 ### Utilities
